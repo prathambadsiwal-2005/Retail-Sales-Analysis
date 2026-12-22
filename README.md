@@ -48,3 +48,7 @@ Created an interactive dashboard containing:
 
 ## Project Outcome
 The project demonstrates how Microsoft Excel can be used for data cleaning, business analysis, data visualization, and generating actionable business insights.
+
+## Dashboard Preview
+
+![Retail Sales Dashboard](Retail_Sales_Dashboard.png)
