@@ -51,4 +51,5 @@ The project demonstrates how Microsoft Excel can be used for data cleaning, busi
 
 ## Dashboard Preview
 
-![Retail Sales Dashboard](Retail_Sales_Dashboard.png)
+![RetailSales Dashboard](RetailSales_Dashboard.png)
+
